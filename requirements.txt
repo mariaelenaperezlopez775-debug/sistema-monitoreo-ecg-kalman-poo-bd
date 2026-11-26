@@ -1,0 +1,6 @@
+# Dependencias para el Monitor de Temperatura LM35 con Filtro de Kalman
+# PySide6 es el framework recomendado en Windows 11 para compatibilidad con Windows App Control
+PySide6>=6.4.0
+pyqtgraph>=0.13.0
+pyserial>=3.5
+numpy>=1.22.0
