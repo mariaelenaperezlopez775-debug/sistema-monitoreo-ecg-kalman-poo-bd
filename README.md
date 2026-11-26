@@ -9,6 +9,10 @@ Aplicación de escritorio biomédica desarrollada en **Python** con **PySide6 / 
 
 El sistema emula una **pantalla de monitor de signos vitales hospitalario**, integrando detección en tiempo real del complejo QRS (Pico R), cálculo de Frecuencia Cardíaca (BPM), intervalo R-R, amplitud pico a pico ($V_{pp}$) y un **Filtro de Kalman 1D** dinámico para la eliminación de ruido electromiográfico (EMG), temblor muscular y deriva de línea base por respiración.
 
+<p align="center">
+  <img src="captura_interfaz_monitor.png" alt="Monitor Clínico de ECG en Tiempo Real" width="850">
+</p>
+
 ---
 
 ## 🌟 Características Principales
